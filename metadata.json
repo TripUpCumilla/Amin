@@ -1,0 +1,5 @@
+{
+  "name": "TUC - Tourism Business Management",
+  "description": "A professional admin-only web application for Trip up Cumilla to manage tour events, guests, payments, and expenses with PDF report generation.",
+  "requestFramePermissions": []
+}
